@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img" aria-labelledby="title">
+  <title id="title">Data-Shield</title>
+  <g transform="translate(7.68 2.64) scale(1.26)">
+    <path fill="#203e4f" d="M32 2 59 12v21c0 17-12 29-27 37C17 62 5 50 5 33V12Z"/>
+    <path fill="none" stroke="#32c5b3" stroke-width="2" d="M32 8 53 16v17c0 13-9 23-21 30C20 56 11 46 11 33V16Z"/>
+    <path fill="none" stroke="#32c5b3" stroke-width="3" d="M23 25h8c7 0 11 4 11 11s-4 11-11 11h-8Z"/>
+    <rect x="20.5" y="22.5" width="5" height="5" fill="#32c5b3"/>
+    <rect x="31.5" y="22.5" width="5" height="5" fill="#32c5b3"/>
+    <rect x="20.5" y="44.5" width="5" height="5" fill="#32c5b3"/>
+    <rect x="31.5" y="44.5" width="5" height="5" fill="#32c5b3"/>
+  </g>
+</svg>

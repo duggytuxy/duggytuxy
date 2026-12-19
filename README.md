@@ -1,40 +1,31 @@
-# Hello World
+<p><img src="assets/laurent-minne.svg" width="100%" alt="Laurent Minne, CISO and Cybersecurity Architect, @duggytuxy"></p>
 
-I'm Security Engineer, Author of Data-Shield IPv4 Blocklist and Open Source Lover
+**Hi, I’m Laurent.** As a CISO, I help teams decide which risks they can accept. As a cybersecurity architect, I turn those decisions into controls that engineers can inspect, test and adapt.
 
-## Data‑Shield IPv4 Blocklist Community
+I build and maintain two open-source tools and a community IPv4 blocklist.
 
-**The Data-Shield IPv4 Blocklist Community** provides an official, curated registry of IPv4 addresses identified as malicious. Updated continuously, this resource offers vital threat intelligence to bolster your **Firewall** and **WAF** instances, delivering a robust, additional layer of security for your infrastructure.
+## Explore my projects
 
-- **The official repository**: ```https://github.com/duggytuxy/Data-Shield_IPv4_Blocklist```
+### <img src="assets/syswarden.svg" width="48" alt="" align="middle"> &nbsp;SYSwarden
 
-## SysWarden v4
+Monitor a Linux host from your terminal and enforce firewall rules with `nftables`. SYSwarden can use the Data-Shield feed directly.
 
-**Host-local Linux defense with auditable, fail-closed enforcement.**
+[GitHub](https://github.com/duggytuxy/syswarden) · [Quick start](https://syswarden.io/docs/getting-started/) · [syswarden.io](https://syswarden.io/)
 
-SysWarden is an open-source Linux security orchestrator that combines an
-authoritative nftables policy, host telemetry, threat-intelligence lists,
-out-of-band WAAP log analysis, authenticated high availability and a native
-terminal dashboard. It is designed for operators who want one reviewable host
-defense layer without placing another proxy in the application data path.
+### <img src="assets/data-shield.svg" width="48" alt="" align="middle"> &nbsp;Data-Shield
 
-SysWarden is not an inline HTTP proxy, a traffic sanitizer or a regulatory
-certification product.
+Compare your firewall or WAF logs with a curated IPv4 blocklist before blocking inbound traffic. The Community Standard feed is free.
 
-Current source version: **v4.10.4**.
+[GitHub](https://github.com/duggytuxy/Data-Shield_IPv4_Blocklist) · [Sample IPs](https://data-shield.eu/#observed-sources) · [data-shield.eu](https://data-shield.eu/)
 
-The latest qualified, stable public release is
-[v4.10.4](https://github.com/duggytuxy/syswarden/releases/tag/v4.10.4).
+### <img src="assets/netwarden.svg" width="48" alt="" align="middle"> &nbsp;NETwarden
 
-## About me!
+Check a link against your rules before opening it. NETwarden filters deceptive links, ads and trackers locally in Chrome, Chromium and Firefox, including Firefox for Android.
 
-To learn more about me, you can visit my Mastodon profile via this link:
+[GitHub](https://github.com/duggytuxy/netwarden) · [User guide](https://netwarden.eu/en/guide/) · [netwarden.eu](https://netwarden.eu/en/)
 
-- **My Mastodon profile**: ```https://mastodon.social/@duggyt```
+## Let’s connect
 
-## Support Data-Shield IPv4 Blocklist and SysWarden!
+Find me on [LinkedIn](https://www.linkedin.com/in/laurent-minne/) or [Mastodon](https://mastodon.social/@duggyt). If you’ve tried one of my projects, I’d love to hear what worked and what you’d change.
 
-Data-Shield IPv4 Blocklist requires time and funding. That is why it is important to appeal for donations so that it can be maintained over time and in the best possible conditions:
-
-- **Ko-Fi**: ```https://ko-fi.com/laurentmduggytuxy```
-
+[Support on Ko-fi](https://ko-fi.com/laurentmduggytuxy) · [Donate via PayPal](https://www.paypal.com/donate/?hosted_button_id=MHZQVBNAVDEDE)

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img" aria-labelledby="title">
+  <title id="title">SYSwarden</title>
+  <defs>
+    <linearGradient id="officialShieldGradient" x1="0" y1="0" x2="0" y2="100">
+      <stop stop-color="#00A3FF"/>
+      <stop offset="1" stop-color="#0055FF"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(12 4.8) scale(.72)">
+      <path d="M50 0 L100 20 V60 C100 90 75 110 50 120 C25 110 0 90 0 60 V20 L50 0 Z" fill="#161B22" stroke="url(#officialShieldGradient)" stroke-width="4"/>
+      <path d="M50 15 L85 30 V55 C85 75 65 90 50 100 C35 90 15 75 15 55 V30 L50 15 Z" fill="none" stroke="#00A3FF" stroke-width="1.5" opacity="0.5"/>
+      <path d="M35 45 L50 60 L35 75" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <line x1="55" y1="75" x2="70" y2="75" stroke="#00A3FF" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>

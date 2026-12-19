@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="336" viewBox="0 0 1200 336" role="img" aria-labelledby="name description">
+  <title id="name">Laurent Minne | CISO and Cybersecurity Architect</title>
+  <desc id="description">A shield stands above three connected layers, representing the network, the host and the browser.</desc>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".25">
+      <stop stop-color="#081626"/>
+      <stop offset=".56" stop-color="#0b2337"/>
+      <stop offset="1" stop-color="#082c39"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#10ced5" stop-opacity=".36"/>
+      <stop offset="1" stop-color="#0b7891" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fade">
+      <stop offset=".28" stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".72" stop-color="#fff"/>
+    </linearGradient>
+    <pattern id="grid" width="72" height="36" patternUnits="userSpaceOnUse">
+      <path d="M0 0 72 36 M0 36 72 0" fill="none" stroke="#7cfcec" stroke-opacity=".105" stroke-width="1"/>
+      <circle cx="36" cy="18" r="1.45" fill="#70e7eb" opacity=".34"/>
+    </pattern>
+    <mask id="east"><rect width="1200" height="336" fill="url(#fade)"/></mask>
+    <clipPath id="frame"><rect width="1200" height="336" rx="26"/></clipPath>
+    <linearGradient id="face" x2=".95" y2=".38">
+      <stop stop-color="#164666"/>
+      <stop offset=".5" stop-color="#146481"/>
+      <stop offset="1" stop-color="#089092"/>
+    </linearGradient>
+    <linearGradient id="edge">
+      <stop stop-color="#2388b7"/>
+      <stop offset=".475" stop-color="#0b3f68"/>
+      <stop offset=".5" stop-color="#146684"/>
+      <stop offset=".53" stop-color="#081d43"/>
+      <stop offset="1" stop-color="#0b4d60"/>
+    </linearGradient>
+    <linearGradient id="rim" x2="1" y2="1">
+      <stop stop-color="#d9fff6"/>
+      <stop offset=".43" stop-color="#64f8db"/>
+      <stop offset=".8" stop-color="#16c8c0"/>
+      <stop offset="1" stop-color="#4f9dff"/>
+    </linearGradient>
+    <linearGradient id="glass" x1=".2" y1="0" x2=".65" y2="1">
+      <stop stop-color="#146b80"/>
+      <stop offset=".65" stop-color="#093756"/>
+      <stop offset="1" stop-color="#062342"/>
+    </linearGradient>
+    <path id="tile" d="M-145 -7 -16 -68 Q0 -76 16 -68 L145 -7 Q160 0 145 7 L16 68 Q0 76 -16 68 L-145 7 Q-160 0 -145 -7Z"/>
+    <g id="plate" stroke-linejoin="round">
+      <path d="M-152 0v12q0 4 7 8l129 61q16 8 32 0l129-61q7-4 7-8V0Z" fill="url(#edge)" stroke="currentColor"/>
+      <use href="#tile" fill="url(#face)" stroke="currentColor" stroke-width="2"/>
+      <use href="#tile" fill="#071f37" fill-opacity=".52" transform="scale(.89)" stroke="currentColor" stroke-opacity=".6"/>
+      <path d="m-123 24 28 13m7 3 6 3m7 3 6 3" stroke="currentColor" stroke-width="2.7" stroke-linecap="round"/>
+      <path d="m92 39 6-3m7-3 6-3m7-3 6-3" stroke="currentColor" stroke-width="3.3" stroke-linecap="round"/>
+    </g>
+    <path id="shield" d="M0 0C24 16 53 24 78 28v49c0 52-28 87-78 111-50-24-78-59-78-111V28C-53 24-24 16 0 0Z"/>
+    <g id="pin">
+      <circle r="10" fill="#1ce3db" opacity=".14"/>
+      <circle r="5" fill="#0b374c" stroke="#50daca" stroke-width="1.8"/>
+      <circle r="2" fill="#d0fff2"/>
+    </g>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="336" fill="url(#sky)"/>
+    <g mask="url(#east)">
+      <rect width="1200" height="336" fill="url(#grid)"/>
+      <ellipse cx="947" cy="141" rx="320" ry="250" fill="url(#light)"/>
+      <g fill="none" stroke="#62dcdc" stroke-opacity=".43" stroke-width="1.6">
+        <path d="m546 0 108 54h72l108 54m-288 228 162-81h72l72-36M654 0l108 54h36l90 45"/>
+        <path d="M1200 9 1092 63h-36l-54 27m198 45-54 27h-72m126 135-90-45h-36l-54-27"/>
+        <path d="m636 315 54-27h72l54-27m-180-144 72 36h108m156 180 72-36h36l54-27"/>
+      </g>
+      <g fill="none" stroke="#55ffdf" stroke-width="2">
+        <path d="m708 153 72 0 72 36m-72 66 72-36m294-57h-36l-54 27m54 63h-36l-54-27" opacity=".75"/>
+        <path d="M726 54l54 27m312-18h-36l-42 21" opacity=".85"/>
+      </g>
+      <use href="#pin" x="726" y="54"/>
+      <use href="#pin" x="708" y="153"/>
+      <use href="#pin" x="780" y="255"/>
+      <use href="#pin" x="1092" y="63"/>
+      <use href="#pin" x="1146" y="162"/>
+      <use href="#pin" x="1110" y="252"/>
+      <circle cx="690" cy="288" r="3" fill="#3892f2"/>
+      <circle cx="1080" cy="297" r="3" fill="#3892f2"/>
+    </g>
+
+    <g transform="translate(945 0)">
+      <use href="#tile" y="256" fill="#041529" opacity=".7"/>
+      <use href="#plate" y="234" color="#4591f0"/>
+      <use href="#plate" y="202" color="#2ec8ee"/>
+      <use href="#plate" y="170" color="#62f3d9"/>
+      <ellipse cy="181" rx="117" ry="50" fill="url(#light)"/>
+      <path d="m-110 172 110 52 110-52" stroke="#7ffff0" stroke-dasharray="3 7" opacity=".7" fill="none"/>
+      <g transform="translate(0 26) scale(.93)" stroke-linejoin="round">
+        <use href="#shield" x="9" y="3" fill="#0c5372" stroke="#32a9ae" stroke-width="2"/>
+        <use href="#shield" fill="url(#glass)" stroke="url(#rim)" stroke-width="6"/>
+        <path d="M0 4C-22 18-51 26-75 31v46c0 49 26 84 75 107Z" fill="#6efbe5" opacity=".085"/>
+        <use href="#shield" transform="translate(0 16) scale(.83)" fill="none" stroke="#66e6d9" stroke-opacity=".45" stroke-width="1.8"/>
+        <path d="m-33 91 23 23 46-50" fill="none" stroke="#063552" stroke-width="17" stroke-linecap="round" transform="translate(2 5)"/>
+        <path d="m-33 91 23 23 46-50" fill="none" stroke="#91ffe2" stroke-width="14" stroke-linecap="round"/>
+      </g>
+    </g>
+
+    <g font-family="Arial, Helvetica, sans-serif">
+      <g transform="translate(62 68)" fill="none" stroke="#69efce" stroke-width="3.7" stroke-linejoin="round" stroke-linecap="round">
+        <path d="m0 7 16-8 16 8-16 8zm0 8 16 8 16-8m-32 8 16 8 16-8"/>
+      </g>
+      <text x="114" y="92" fill="#92f5de" font-family="Consolas, 'Liberation Mono', monospace" font-size="24" font-weight="700" letter-spacing="3.5">DUGGYTUXY</text>
+      <text x="56" y="190" font-size="89" font-weight="700" letter-spacing="-4" fill="#f3f9ff">Laurent Minne<tspan fill="#68f3cf">.</tspan></text>
+      <text x="61" y="254" font-size="36" fill="#d7e9f4" letter-spacing="-.5"><tspan fill="#73f5d6" font-weight="700">CISO</tspan><tspan dx="18" fill="#558699">/</tspan><tspan dx="18">Cybersecurity Architect</tspan></text>
+    </g>
+  </g>
+</svg>
